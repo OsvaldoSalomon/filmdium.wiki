@@ -8,6 +8,7 @@
 - Commenting on stories
 - Follows and feed
 - Likes
+- Search
 - BONUS: Topics / Categories
 - BONUS: Bookmarks
 
