@@ -37,7 +37,7 @@
 * All users can see how many users have liked a story or comment.
 
 ## 6. Search
-* Logged in users can search topics and users.
+* All users can search topics and users.
 
 ## Side Bonus - Topics
 * Logged in users can add topics to their stories.
