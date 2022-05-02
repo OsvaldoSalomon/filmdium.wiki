@@ -36,6 +36,9 @@
 * Logged in users can remove their own like from stories and comments.
 * All users can see how many users have liked a story or comment.
 
+## 6. Search
+* Logged in users can search topics and users.
+
 ## Side Bonus - Topics
 * Logged in users can add topics to their stories.
 * All users can click on topics to view a list of recent stories that contain that topic.
@@ -44,7 +47,7 @@
 * Logged in users can bookmark a story.
 * Logged in users can remove a bookmark.
 
-## 6. Production
+## 7. Production
 * Brief explanation of what the app is and does.
 * How to start development environment
 * Technologies used
