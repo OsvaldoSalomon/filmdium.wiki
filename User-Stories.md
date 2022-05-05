@@ -36,7 +36,7 @@
 
 ## Create Stories
 * As a logged in user, I want to be able to post new Stories.
-  * When I'm on the /story/new page:
+  * When I'm on the /stories/new page:
     * I can write and submit a new Story.
       * So that I can share my thoughts with my friends.
 
@@ -64,3 +64,48 @@
     * I can click "Confirm Delete" to permanently delete a Story I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
+## Create Comments
+* As a logged in user, I want to be able to comment on stories.
+  * When I'm on the /stories/:id page
+    * I can write and submit a new comment.
+      * So that I can share my thoughts with my friends.
+
+## Viewing Comments
+* As a logged in or logged out user, I want to be able to view the comments on a story.
+  * When I'm on the /stories page:
+    * I can view all the comments on each story.
+    * So that I can read and interact with the thoughts of my friends.
+    * As a logged in or logged out user, I want to be able to view a specific Story and its associated comments and likes.
+  * When I'm on the /stories/:id page:
+    * I can view the comments and likes of the story.
+    * So that I can read and interact with the thoughts of my friends, and add my own thoughts in the comments.
+
+## Updating Comments
+* As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the Story anywhere that Story appears.
+  * When I'm on the /stories, /stories/:id, or /users/:id/stories pages:
+    * When I click the "Edit" button a modal confirmation will be shown
+    * I can click "Confirm Edit" to make permanent changes to comments I have posted.
+      * So that I can fix any errors I make in my comments.
+
+## Deleting Comments
+* As a logged in user, I want to be able to delete my comments by clicking an Delete button associated with the Story anywhere that Story appears.
+  * When I'm on the /stories, /stories/:id, or /users/:id/stories pages:
+    * When I click the "Delete" button a modal confirmation will be shown
+    * I can click "Confirm Delete" to permanently delete a comment I have posted.
+      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
+## Create Likes
+* As a logged in user, I want to be able to like on stories.
+  * When I'm on the /stories/:id page
+    * I can like the story.
+      * So that I can support the story.
+
+## Viewing Likes
+* As a logged in or logged out user, I want to be able to view the likes on a story.
+  * When I'm on the /stories page:
+    * I can view all the likes on each story.
+    * So that I can see which posts are more popular.
+    * As a logged in or logged out user, I want to be able to view a specific Story and its associated comments and likes.
+  * When I'm on the /stories/:id page:
+    * I can view the comments and likes of the story.
+    * So that I can read and interact with the thoughts of my friends by liking their stories.
