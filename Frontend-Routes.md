@@ -17,11 +17,11 @@ This page displays a signup form.
 ## ```/```
 This page displays the ten most recent Stories and their Likes, as well as a navigation bar with login/signup or logout buttons. Each Story has an update and delete button if it belongs to the currently logged in user. Logged in users can like the Stories on this page.
 
-* ```GET /```
+* ```GET /stories/:id```
 * ```POST /stories/:id/likes```
-* ```DELETE /stories/:id/likes```
+* ```DELETE /stories/:id/likes/:id```
 
-## ```/stories```
+## ```/stories/new```
 This page displays a form with which a logged in user can craft a new Story, as well as a navigation bar with login/signup or logout buttons.
 
 * ```POST /stories```
@@ -31,6 +31,6 @@ This page displays individual Stories with associated Comments and Likes, as wel
 
 * ```GET /stories/:id```
 * ```POST /stories/:id/likes```
-* ```DELETE /stories/:id/likes```
+* ```DELETE /stories/:id/likes/:id```
 * ```POST /stories/:id/comments```
-* ```DELETE /stories/:id/comments```
+* ```DELETE /stories/:id/comments/:id```
