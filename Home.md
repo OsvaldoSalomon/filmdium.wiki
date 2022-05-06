@@ -32,7 +32,7 @@
 * All users can view comments on stories.
 
 ## 5. Likes
-* Logged in users can like stories and comments as many times as they want.
+* Logged in users can like stories and comments.
 * All users can see how many users have liked a story or comment.
 
 ## 6. Search
