@@ -109,3 +109,9 @@
   * When I'm on the /stories/:id page:
     * I can view the comments and likes of the story.
     * So that I can read and interact with the thoughts of my friends by liking their stories.
+
+## Deleting Likes
+* As a logged in user, I want to be able to delete my likes by clicking an Delete button associated with the Story anywhere that Story appears.
+  * When I'm on the /stories, /stories/:id, or /users/:id/stories pages:
+    * I can click the like button to permanently delete the like I have posted.
+     
