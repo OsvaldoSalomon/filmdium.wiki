@@ -2,10 +2,10 @@
 | Column Name   | data type     |  details       |
 | ------------- | ------------- | -------------  |    
 | id            | integer       |  not null, primary key  |
-| full_name     | string        |  not null,  |
+| fullName     | string        |  not null,  |
 | username      | string        |  not null, unique |
 | email         | string        |  not null, unique |
-| password      | string        |  not null  |
+| hashedPassword      | string        |  not null  |
 | created_at    | datetime      |  not null  |
 | updated_at    | datetime      |  not null  |
 
