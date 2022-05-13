@@ -35,5 +35,4 @@ This page displays individual Stories with associated Comments and Likes, as wel
 * ```PUT /api/comments/:id```
 * ```DELETE /api/comments/:id```
 * ```POST /api/likes```
-* ```DELETE /api/likes/:id```
 
